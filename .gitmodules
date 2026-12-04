@@ -5,3 +5,6 @@
 [submodule "FILEST"]
 	path = FILEST
 	url = https://github.com/kridsadakorn/filest
+[submodule "KRIS"]
+	path = KRIS
+	url = https://github.com/kridsadakorn/kris
